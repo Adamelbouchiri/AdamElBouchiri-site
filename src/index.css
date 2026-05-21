@@ -175,6 +175,12 @@
     box-shadow: 0 20px 50px -15px rgb(191 119 246 / 0.25);
   }
 
+  /* Portrait fade: soften the studio white-background of the about photo in dark mode */
+  .dark .portrait-fade {
+    -webkit-mask-image: radial-gradient(ellipse 78% 92% at 50% 56%, black 45%, transparent 92%);
+    mask-image: radial-gradient(ellipse 78% 92% at 50% 56%, black 45%, transparent 92%);
+  }
+
   /* Cursor blink */
   .cursor::after {
     content: '▊';
