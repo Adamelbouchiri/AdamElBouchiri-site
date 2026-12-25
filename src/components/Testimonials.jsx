@@ -22,7 +22,7 @@ function TestimonialCard({ item, index }) {
       ref={ref}
       initial={{ opacity: 0, y: 30 }}
       animate={visible ? { opacity: 1, y: 0 } : {}}
-      transition={{ duration: 0.6, delay: (index % 4) * 0.08, ease: [0.22, 1, 0.36, 1] }}
+      transition={{ duration: 0.6, delay: (index % 3) * 0.08, ease: [0.22, 1, 0.36, 1] }}
       className="glass rounded-2xl p-6 card-lift group relative overflow-hidden h-full flex flex-col"
     >
       <div
@@ -77,7 +77,7 @@ export default function Testimonials() {
           </h2>
         </motion.div>
 
-        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
           {items.map((item, i) => (
             <TestimonialCard key={item.name + i} item={item} index={i} />
           ))}

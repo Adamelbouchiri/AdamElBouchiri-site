@@ -19,7 +19,7 @@
       "$ who am i",
       "adam_el_bouchiri",
       "$ cat role.txt",
-      "Développeur Fullstack · Maroc",
+      "Head of Technology @ Taahud · Développeur Fullstack",
       "$ ls stack/",
       "react  laravel  tailwind  git",
       "$ status",
@@ -29,7 +29,7 @@
   "about": {
     "label": "// à propos",
     "title": "Le web, des deux côtés de la stack.",
-    "p1": "Je suis développeur fullstack basé au Maroc. Au cours des deux dernières années, j'ai livré 12 vrais projets — une année en freelance et mon poste actuel chez Taahud Corporation, où je travaille depuis un an.",
+    "p1": "Je suis développeur fullstack basé au Maroc. Au cours des deux dernières années, j'ai livré 12 vrais projets — une année en freelance et mon poste actuel de Head of Technology et développeur fullstack chez Taahud Corporation, où je travaille depuis un an.",
     "p2": "Au quotidien, c'est React côté front et Laravel côté back, assemblés avec Tailwind, MySQL et un workflow Git solide. Les détails qui comptent : accessibilité, responsive, et les petites interactions qui donnent vie au produit.",
     "stats": {
       "experience": "Années de code",
@@ -98,44 +98,19 @@
     "title": "Ce que disent les clients.",
     "items": [
       {
-        "name": "Sara Mansouri",
-        "role": "Fondatrice · Atelier Numérique",
-        "quote": "Adam a livré notre projet dans les délais avec un code propre et maintenable. Communication claire et professionnelle du début à la fin."
+        "name": "Reab",
+        "role": "CEO · Taahud",
+        "quote": "Adam a construit toute la plateforme Taahud : l'API Laravel, le frontend React, jusqu'à l'hébergement et la sécurité. Il prend les choses en main, livre de façon fiable et garde toujours en tête les objectifs business."
       },
       {
-        "name": "Khalid Al-Harbi",
-        "role": "CTO · Tawasul Tech",
-        "quote": "Ingénieur fullstack solide — il prend en main de A à Z. Notre API Laravel tourne sans accroc en production."
+        "name": "Fahad",
+        "role": "Propriétaire · Plateforme de trading crypto",
+        "quote": "Adam a construit ma plateforme de trading de A à Z : ordres Binance en direct, graphiques en temps réel et panneau de bot. Rapide, précis et toujours réactif quand j'avais besoin de modifications."
       },
       {
-        "name": "Nora Al-Dosari",
-        "role": "Product Manager · Pixelware",
-        "quote": "Il accueille bien les retours et livre vite. Le front-end qu'il a construit nous a aidés à atteindre nos mille premiers utilisateurs."
-      },
-      {
-        "name": "Yasmine Alaoui",
-        "role": "Directrice Créative · Studio Noor",
-        "quote": "Implémentation pixel-perfect de chaque Figma envoyé. J'avais l'impression de travailler avec un partenaire front-end, pas un prestataire."
-      },
-      {
-        "name": "Abdullah Al-Qahtani",
-        "role": "Fondateur · Mawared Cloud",
-        "quote": "Il a repris notre MVP à moitié fini et l'a livré en trois semaines. Honnête sur le périmètre et les délais."
-      },
-      {
-        "name": "Tunde Adeyemi",
-        "role": "Product Lead · Brightline Labs",
-        "quote": "Fiable, rapide et réfléchi. L'intégration Stripe qu'il a mise en place gère nos paiements sans le moindre souci."
-      },
-      {
-        "name": "Fahad Al-Otaibi",
-        "role": "Responsable Opérations · Salasil Logistics",
-        "quote": "Adam a construit tout notre tableau de bord admin. L'équipe interne l'a adopté dès le premier jour."
-      },
-      {
-        "name": "Sarah Mitchell",
-        "role": "Responsable Marketing · Atlas Media",
-        "quote": "Délai éclair sur notre landing page. Brief parfaitement saisi en un temps record."
+        "name": "Taahud COO",
+        "role": "COO · Taahud",
+        "quote": "Adam transforme nos besoins opérationnels en outils que l'équipe utilise vraiment. Il comprend vite le problème, communique clairement et livre dans les délais."
       }
     ]
   },

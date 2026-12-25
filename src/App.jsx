@@ -14,16 +14,16 @@ import { useLanguage } from './contexts/LanguageContext'
 // SEO metadata per language
 const META = {
   en: {
-    title: 'Adam El Bouchiri — Fullstack Developer | React, Laravel',
-    description: 'Mid-level fullstack developer based in Morocco. Building modern web experiences with React, Laravel, and Tailwind CSS.',
+    title: 'Adam El Bouchiri — Head of Technology & Fullstack Developer',
+    description: 'Head of Technology at Taahud and fullstack developer based in Morocco. Building modern, secure web platforms end-to-end with React, Laravel, and Tailwind CSS.',
   },
   fr: {
-    title: 'Adam El Bouchiri — Développeur Fullstack | React, Laravel',
-    description: 'Développeur fullstack de niveau intermédiaire basé au Maroc. Création d\'expériences web modernes avec React, Laravel et Tailwind CSS.',
+    title: 'Adam El Bouchiri — Head of Technology & Développeur Fullstack',
+    description: 'Head of Technology chez Taahud et développeur fullstack basé au Maroc. Je conçois des plateformes web modernes et sécurisées de A à Z avec React, Laravel et Tailwind CSS.',
   },
   ar: {
-    title: 'آدم البوشيري — مطور ويب متكامل | React و Laravel',
-    description: 'مطور ويب متكامل بمستوى متوسط مقيم في المغرب. أبني تجارب ويب حديثة باستخدام React و Laravel و Tailwind CSS.',
+    title: 'آدم البوشيري — رئيس قسم التقنية ومطور ويب متكامل',
+    description: 'رئيس قسم التقنية في تعاهُد ومطور ويب متكامل مقيم في المغرب. أبني منصات ويب حديثة وآمنة من البداية إلى النهاية باستخدام React و Laravel و Tailwind CSS.',
   },
 }
 
