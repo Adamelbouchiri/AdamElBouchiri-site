@@ -66,8 +66,7 @@
       {
         "name": "Taahud — Refonte Laravel Blade",
         "description": "Refonte complète de la plateforme Taahud en Laravel Blade — la même plateforme numérique intégrée qui relie entrepreneurs, particuliers et bureaux d'études pour la gestion de projets de construction de bout en bout, reconstruite comme une application Laravel rendue côté serveur. Inclut des tableaux de bord par rôle pour admins, entrepreneurs et chaque type de compte, un store où les fournisseurs ajoutent leurs produits, une marketplace de projets où les particuliers publient et où les prestataires postulent, un système d'abonnement qui conditionne l'accès à la plateforme avec paiements via la passerelle Moyasar, plus un système de notifications complet.",
-        "tags": ["Laravel", "Blade", "Tailwind", "MySQL", "Moyasar"],
-        "liveUrl": "https://taahud.sa"
+        "tags": ["Laravel", "Blade", "Tailwind", "MySQL", "Moyasar"]
       },
       {
         "name": "Mini-Coursera LMS (PFE)",
@@ -76,8 +75,8 @@
         "sourceUrl": "https://github.com/Adamelbouchiri/laravel-final-project"
       },
       {
-        "name": "Doctor Banani Dentisterie",
-        "description": "Application web pour le cabinet dentaire du Dr. Banani — front-end React (Vite) et back-end Laravel. Les patients s'inscrivent via un parcours en deux étapes, se connectent par email/mot de passe ou OAuth Google/Facebook, prennent et gèrent leurs rendez-vous, et paient en ligne via Stripe. Chaque utilisateur dispose de paramètres pour modifier avatar, nom et mot de passe, avec un flux complet de mot de passe oublié/réinitialisation. Un tableau de bord admin gère les utilisateurs et tous les rendez-vous (consultation, modification, suppression). API sécurisée par Sanctum avec système de notifications.",
+        "name": "Doctor Bennani",
+        "description": "Application web pour le cabinet dentaire du Dr. Bennani — front-end React (Vite) et back-end Laravel. Les patients s'inscrivent via un parcours en deux étapes, se connectent par email/mot de passe ou OAuth Google/Facebook, prennent et gèrent leurs rendez-vous, et paient en ligne via Stripe. Chaque utilisateur dispose de paramètres pour modifier avatar, nom et mot de passe, avec un flux complet de mot de passe oublié/réinitialisation. Un tableau de bord admin gère les utilisateurs et tous les rendez-vous (consultation, modification, suppression). API sécurisée par Sanctum avec système de notifications.",
         "tags": ["Laravel", "React", "Sanctum", "Stripe", "OAuth", "MySQL"],
         "sources": [
           { "label": "Frontend", "url": "https://github.com/Adamelbouchiri/Dentist" },

@@ -66,8 +66,7 @@
       {
         "name": "Taahud — Laravel Blade Remake",
         "description": "Full Laravel Blade remake of the Taahud platform — the same integrated digital platform connecting contractors, individuals, and engineering offices to streamline construction project management, rebuilt as a server-rendered Laravel app. Includes role-based dashboards for admins, contractors, and every account type, a supplier store where vendors add products, a project marketplace where individuals post jobs and service providers apply, a subscription system that gates platform access with payments handled through the Moyasar gateway, plus a full notification system.",
-        "tags": ["Laravel", "Blade", "Tailwind", "MySQL", "Moyasar"],
-        "liveUrl": "https://taahud.sa"
+        "tags": ["Laravel", "Blade", "Tailwind", "MySQL", "Moyasar"]
       },
       {
         "name": "Mini-Coursera LMS (PFE)",
@@ -76,8 +75,8 @@
         "sourceUrl": "https://github.com/Adamelbouchiri/laravel-final-project"
       },
       {
-        "name": "Doctor Banani Dentisterie",
-        "description": "Web app for Dr. Banani's dental practice — React frontend (Vite) and Laravel backend. Patients go through a two-step registration, log in with email/password or Google/Facebook OAuth, book and manage appointments, and pay online through Stripe. Each user has account settings to update avatar, name, and password, plus a full forgot/reset password flow. An admin dashboard manages users and every appointment (view, update, delete). Sanctum-secured API with a notification system.",
+        "name": "Doctor Bennani",
+        "description": "Web app for Dr. Bennani's dental practice — React frontend (Vite) and Laravel backend. Patients go through a two-step registration, log in with email/password or Google/Facebook OAuth, book and manage appointments, and pay online through Stripe. Each user has account settings to update avatar, name, and password, plus a full forgot/reset password flow. An admin dashboard manages users and every appointment (view, update, delete). Sanctum-secured API with a notification system.",
         "tags": ["Laravel", "React", "Sanctum", "Stripe", "OAuth", "MySQL"],
         "sources": [
           { "label": "Frontend", "url": "https://github.com/Adamelbouchiri/Dentist" },
