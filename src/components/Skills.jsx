@@ -4,7 +4,7 @@ import { useScrollReveal } from '../hooks/useScrollReveal'
 
 const SKILL_GROUPS = {
   frontend: ['React', 'JavaScript', 'TypeScript', 'Tailwind CSS', 'HTML5', 'CSS3'],
-  backend: ['Laravel', 'PHP', 'MySQL', 'REST APIs', 'Node.js', 'Eloquent ORM'],
+  backend: ['Laravel', 'PHP', 'MySQL', 'REST APIs', 'C#', 'Eloquent ORM'],
   tools: ['Git', 'GitHub', 'VS Code', 'Postman', 'Linux'],
 }
 

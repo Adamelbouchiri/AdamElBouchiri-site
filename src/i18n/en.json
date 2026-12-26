@@ -29,7 +29,7 @@
   "about": {
     "label": "// about",
     "title": "Building the web, both sides of the stack.",
-    "p1": "I'm a fullstack developer based in Morocco. Over the past two years I've shipped 12 real projects — a year of freelance work alongside my current role as Head of Technology and fullstack developer at Taahud Corporation, where I've been for the past year.",
+    "p1": "I'm a fullstack developer based in Morocco. Over the past two years I've shipped 6 real projects — a year of freelance work alongside my current role as Head of Technology and fullstack developer at Taahud Corporation, where I've been for the past year.",
     "p2": "My day-to-day is React on the frontend and Laravel on the backend, glued together with Tailwind, MySQL, and a solid Git workflow. I care about details that ship — accessibility, responsiveness, and the small interactions that make products feel alive.",
     "stats": {
       "experience": "Years coding",

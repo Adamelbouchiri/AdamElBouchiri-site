@@ -4,7 +4,7 @@ import { useScrollReveal } from '../hooks/useScrollReveal'
 
 const stats = [
   { key: 'experience', value: '2+' },
-  { key: 'projects', value: '12' },
+  { key: 'projects', value: '6' },
   { key: 'tech', value: '12' },
 ]
 

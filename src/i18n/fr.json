@@ -29,7 +29,7 @@
   "about": {
     "label": "// à propos",
     "title": "Le web, des deux côtés de la stack.",
-    "p1": "Je suis développeur fullstack basé au Maroc. Au cours des deux dernières années, j'ai livré 12 vrais projets — une année en freelance et mon poste actuel de Head of Technology et développeur fullstack chez Taahud Corporation, où je travaille depuis un an.",
+    "p1": "Je suis développeur fullstack basé au Maroc. Au cours des deux dernières années, j'ai livré 6 vrais projets — une année en freelance et mon poste actuel de Head of Technology et développeur fullstack chez Taahud Corporation, où je travaille depuis un an.",
     "p2": "Au quotidien, c'est React côté front et Laravel côté back, assemblés avec Tailwind, MySQL et un workflow Git solide. Les détails qui comptent : accessibilité, responsive, et les petites interactions qui donnent vie au produit.",
     "stats": {
       "experience": "Années de code",
