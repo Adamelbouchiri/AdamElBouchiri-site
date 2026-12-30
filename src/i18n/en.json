@@ -29,7 +29,7 @@
   "about": {
     "label": "// about",
     "title": "Building the web, both sides of the stack.",
-    "p1": "I'm a fullstack developer based in Morocco. Over the past two years I've shipped 6 real projects — a year of freelance work alongside my current role as Head of Technology and fullstack developer at Taahud Corporation, where I've been for the past year.",
+    "p1": "I'm a fullstack developer based in Morocco. Over the past two years I've shipped 8 real projects — a year of freelance work alongside my current role as Head of Technology and fullstack developer at Taahud Corporation, where I've been for the past year.",
     "p2": "My day-to-day is React on the frontend and Laravel on the backend, glued together with Tailwind, MySQL, and a solid Git workflow. I care about details that ship — accessibility, responsiveness, and the small interactions that make products feel alive.",
     "stats": {
       "experience": "Years coding",
@@ -84,11 +84,19 @@
         ]
       },
       {
-        "name": "Xora",
-        "description": "A modern SaaS landing page built with React and Tailwind — marketing hero, feature sections, pricing, and a fully responsive, pixel-tight UI. A frontend showcase focused on polished product-site styling.",
-        "tags": ["React", "Vite", "Tailwind"],
-        "sourceUrl": "https://github.com/Adamelbouchiri/Xora-react.js-tailwind-css",
-        "liveUrl": "https://xora-app-me.netlify.app"
+        "name": "Swayaa",
+        "description": "A private tutoring marketplace for Morocco — Next.js frontend and Laravel API. Parents search tutors by subject, level, and city without an account, then reach out on WhatsApp or send a lesson request. Tutors get a public profile, phone verification, and a dashboard for requests, reviews, stats, and subscriptions paid by bank transfer or through YouCan Pay. An admin panel handles identity checks, payments, and review moderation. Fully bilingual in Arabic (RTL) and French, with SEO pages per subject and city.",
+        "tags": ["Next.js", "TypeScript", "Laravel", "Sanctum", "Tailwind", "YouCan Pay"]
+      },
+      {
+        "name": "Stores API",
+        "description": "One Laravel API powering two Moroccan online stores, beauty and menswear, with each store's data kept separate. Covers the catalog with variants and filters, batch-based stock with expiry dates, checkout with coupons and offers, and the full order lifecycle: WhatsApp confirmation, Sendit courier shipping, returns, and exchanges. Staff get role-based permissions, two-factor login, and an audit log. Responses in Arabic, French, and English, tested with Pest and documented in Postman.",
+        "tags": ["Laravel", "REST API", "MySQL", "Redis", "Sanctum", "Pest"]
+      },
+      {
+        "name": "Kirei",
+        "description": "Storefront and admin panel for a Moroccan beauty brand, built as a single Next.js app on top of the Stores API. Shoppers browse by category, filter products, find their match with a skin quiz, check out, track orders, and manage their account and wishlist. The admin covers products, stock, purchase orders, order confirmation, coupons, and team access. Mobile-first and SEO-focused, in Arabic (RTL), French, and English.",
+        "tags": ["Next.js", "React", "TypeScript", "Tailwind", "next-intl"]
       }
     ]
   },
@@ -118,7 +126,6 @@
     "title": "Let's build something.",
     "subtitle": "Have a project in mind or just want to say hi? My inbox is always open.",
     "email_personal": "Personal email",
-    "email_work": "Work email",
     "call_me": "Call me",
     "social": "Find me online"
   },

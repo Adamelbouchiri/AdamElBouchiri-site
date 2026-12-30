@@ -19,7 +19,6 @@ const SOCIALS = [
 ]
 
 const EMAIL_PERSONAL = 'elbouchiriadam@gmail.com'
-const EMAIL_WORK = 'adam@taahud.sa'
 const PHONE = '+212767759400'
 const PHONE_DISPLAY = '+212 7 67 75 94 00'
 
@@ -59,7 +58,7 @@ export default function Contact() {
           initial={{ opacity: 0, y: 30 }}
           animate={visible ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.7, delay: 0.15 }}
-          className="grid sm:grid-cols-3 gap-4 mb-6"
+          className="grid sm:grid-cols-2 gap-4 mb-6"
         >
           <a
             href={`mailto:${EMAIL_PERSONAL}`}
@@ -71,20 +70,6 @@ export default function Contact() {
             <div className="flex-1 min-w-0">
               <div className="font-mono text-xs text-accent-500 mb-0.5">{t('contact.email_personal')}</div>
               <div className="font-mono text-sm truncate">{EMAIL_PERSONAL}</div>
-            </div>
-            <ArrowUpRight className="w-5 h-5 text-muted group-hover:text-accent-500 group-hover:translate-x-1 group-hover:-translate-y-1 transition-all rtl:scale-x-[-1] rtl:group-hover:-translate-x-1" />
-          </a>
-
-          <a
-            href={`mailto:${EMAIL_WORK}`}
-            className="glass rounded-2xl p-6 card-lift group flex items-center gap-4"
-          >
-            <div className="w-12 h-12 rounded-xl bg-accent-500/10 border border-accent-500/20 flex items-center justify-center group-hover:scale-110 transition-transform">
-              <Mail className="w-5 h-5 text-accent-500" />
-            </div>
-            <div className="flex-1 min-w-0">
-              <div className="font-mono text-xs text-accent-500 mb-0.5">{t('contact.email_work')}</div>
-              <div className="font-mono text-sm truncate">{EMAIL_WORK}</div>
             </div>
             <ArrowUpRight className="w-5 h-5 text-muted group-hover:text-accent-500 group-hover:translate-x-1 group-hover:-translate-y-1 transition-all rtl:scale-x-[-1] rtl:group-hover:-translate-x-1" />
           </a>

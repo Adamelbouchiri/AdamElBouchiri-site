@@ -29,7 +29,7 @@
   "about": {
     "label": "// à propos",
     "title": "Le web, des deux côtés de la stack.",
-    "p1": "Je suis développeur fullstack basé au Maroc. Au cours des deux dernières années, j'ai livré 6 vrais projets — une année en freelance et mon poste actuel de Head of Technology et développeur fullstack chez Taahud Corporation, où je travaille depuis un an.",
+    "p1": "Je suis développeur fullstack basé au Maroc. Au cours des deux dernières années, j'ai livré 8 vrais projets — une année en freelance et mon poste actuel de Head of Technology et développeur fullstack chez Taahud Corporation, où je travaille depuis un an.",
     "p2": "Au quotidien, c'est React côté front et Laravel côté back, assemblés avec Tailwind, MySQL et un workflow Git solide. Les détails qui comptent : accessibilité, responsive, et les petites interactions qui donnent vie au produit.",
     "stats": {
       "experience": "Années de code",
@@ -84,11 +84,19 @@
         ]
       },
       {
-        "name": "Xora",
-        "description": "Une landing page SaaS moderne en React et Tailwind — hero marketing, sections de fonctionnalités, tarifs et une UI entièrement responsive et pixel-perfect. Une vitrine front-end axée sur le style soigné des sites produit.",
-        "tags": ["React", "Vite", "Tailwind"],
-        "sourceUrl": "https://github.com/Adamelbouchiri/Xora-react.js-tailwind-css",
-        "liveUrl": "https://xora-app-me.netlify.app"
+        "name": "Swayaa",
+        "description": "Une marketplace de cours particuliers pour le Maroc — front-end Next.js et API Laravel. Les parents cherchent un professeur par matière, niveau et ville sans créer de compte, puis le contactent sur WhatsApp ou envoient une demande de cours. Les professeurs disposent d'un profil public, d'une vérification par téléphone et d'un tableau de bord pour les demandes, avis, statistiques et abonnements payés par virement ou via YouCan Pay. Un panneau admin gère les vérifications d'identité, les paiements et la modération des avis. Entièrement bilingue arabe (RTL) et français, avec des pages SEO par matière et par ville.",
+        "tags": ["Next.js", "TypeScript", "Laravel", "Sanctum", "Tailwind", "YouCan Pay"]
+      },
+      {
+        "name": "Stores API",
+        "description": "Une seule API Laravel pour deux boutiques en ligne marocaines, beauté et mode homme, avec des données séparées pour chaque boutique. Elle couvre le catalogue avec variantes et filtres, le stock par lots avec dates de péremption, le checkout avec coupons et offres, et tout le cycle de commande : confirmation WhatsApp, livraison via Sendit, retours et échanges. Côté équipe : permissions par rôle, connexion à deux facteurs et journal d'audit. Réponses en arabe, français et anglais, testée avec Pest et documentée dans Postman.",
+        "tags": ["Laravel", "REST API", "MySQL", "Redis", "Sanctum", "Pest"]
+      },
+      {
+        "name": "Kirei",
+        "description": "Boutique en ligne et panneau admin d'une marque de beauté marocaine, réunis dans une seule application Next.js connectée à la Stores API. Les clients parcourent les catégories, filtrent les produits, trouvent les soins adaptés grâce à un quiz de peau, commandent, suivent leurs commandes et gèrent leur compte et leurs favoris. L'admin couvre produits, stock, bons de commande, confirmation des commandes, coupons et accès de l'équipe. Mobile-first et optimisée SEO, en arabe (RTL), français et anglais.",
+        "tags": ["Next.js", "React", "TypeScript", "Tailwind", "next-intl"]
       }
     ]
   },
@@ -118,7 +126,6 @@
     "title": "Construisons quelque chose.",
     "subtitle": "Un projet en tête ou juste envie de dire bonjour ? Ma boîte de réception est toujours ouverte.",
     "email_personal": "Email personnel",
-    "email_work": "Email professionnel",
     "call_me": "M'appeler",
     "social": "Me retrouver en ligne"
   },
